@@ -1,0 +1,6 @@
+{
+  "name": "MPV Simulator — Mobile Positioning Data",
+  "description": "Prototipe aplikasi web simulasi, visualisasi GIS, mesin aturan, audit keterlacakan, dan uji penerimaan Mobile Positioning Data (MPD) sesuai KAK Angkutan Lebaran 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
